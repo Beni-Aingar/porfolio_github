@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sixing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+header { 
+    background-color: black;
+    color: white;
+    padding: 20px 0;
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%; 
+  padding: 20px 0;
+}
+header-left h2 {
+margin-left: 20px;
+}
+header-left  h2 strong {
+    color: #c83f3f;
+}
+header-right {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex; 
+}
+
+header-right li {
+  margin-left: 15px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+}
+.menu li a {
+color: white;
+text-decoration: none;
+padding: 10px 15px;
+transition: background-color 0.3s;
+}
+#accueil{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    text-align: left;
+
+}
+.presentation-text{
+    flex: 1;
+    padding-right: 20px;
+}
+
+.presentation-image{
+max-width: 100%;
+height: auto;
+}
+
+#a_propos{
+    background-color: #838383;
+    padding: 50px;
+    width: 100%;
+    color: white;
+}
+.special{
+    color:#C83F3F
+}
+P{
+    font-size: 22px;
+}
+.about-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+.about-text{
+flex: 1;
+text-align: left;
+padding-right: 20px;
+}
+.about-image img {
+    border-radius: 50%;
+    padding-right: 20px;
+}
+#projets{
+    padding: 50px 0;
+}
+.projets-list{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+  .projet-item{
+    background-color: #6b5959;
+    padding: 50px 0;
+    border:1px solid #ddd;
+    border-raduis: 5px;
+    padding: 20px;
+    width: 30%;
+}
+#competences{
+  background-color: #838383;
+    padding: 50px, 0; 
+}
+.competences-container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+.competences-item{
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    width: 300px;
+}
+.competences-item label{
+    display: block;
+    margin-bottom: 5px;
+}
+#contact {
+    background-color: black;
+    color: white;
+    padding: 50px 0;
+}
+ .contact-form {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+ .form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+ .form-group {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+ .form-group .half-width {
+      width: 100%;
+      margin-bottom: 20px;
+}
+ .form-group .full-width {
+      width: 100%;
+      margin-bottom: 20px;
+}
+ .form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px; solid #c83f3f;
+    border-radius: 5px;
+    font-size: 10px;
+}
+.submit-btn {
+    background-color: #c83f3f;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    display: block;
+    margin: 20px auto 0;
+    width: auto;
+}
+.submit-btn:hover{
+    background-color: #c12696;
+}
+footer{
+    background-color: #838383;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.footer-left, .footer-right {
+padding: 0% 20px;
+}
+
